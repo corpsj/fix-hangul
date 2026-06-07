@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>한글 표기 교정기 | fix-hangul</title>
+  <meta name="description" content="한국어 맞춤법, 띄어쓰기, 외래어 표기 헷갈릴 때 1초 해결. 표준국어대사전 기준. 무료.">
+  <meta name="keywords" content="한글 맞춤법, 띄어쓰기, 외래어 표기, 교정기, 한국어, 국어, fix-hangul">
+  <meta name="author" content="fix-hangul">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="한글 표기 교정기 | fix-hangul">
+  <meta property="og:description" content="표준국어대사전 기준. 240개 표기 규칙. 무료.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔤</text></svg>">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard Variable', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- 구조화된 데이터: 검색 엔진이 사이트 정보 이해 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "fix-hangul",
+    "description": "한국어 맞춤법, 띄어쓰기, 외래어 표기 교정 도구",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "ko",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "KRW"
+    }
+  }
+  </script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 min-h-screen font-sans antialiased transition-colors">
+
+  <!-- Header -->
+  <header class="border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-bold tracking-tight">
+        🔤 <span class="text-blue-600 dark:text-blue-400">fix-hangul</span>
+      </a>
+      <nav class="flex items-center gap-3">
+        <a href="how-to-use.html" class="text-sm text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hidden sm:inline">사용법</a>
+        <a href="rules.html" class="text-sm text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hidden sm:inline">규칙</a>
+        <a href="faq.html" class="text-sm text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hidden sm:inline">FAQ</a>
+        <button id="themeToggle" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="다크모드 토글">
+          <span class="dark:hidden">🌙</span>
+          <span class="hidden dark:inline">☀️</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 py-8 sm:py-12">
+
+    <!-- Hero -->
+    <section class="text-center mb-8 sm:mb-12">
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">
+        한글 표기, <span class="text-blue-600 dark:text-blue-400">한 번에 확인</span>
+      </h1>
+      <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 mb-6">
+        표준국어대사전 기준. 띄어쓰기, 맞춤법, 외래어 표기 헷갈릴 때 1초 해결.
+      </p>
+
+      <!-- Search -->
+      <div class="max-w-xl mx-auto">
+        <form id="searchForm" class="relative" autocomplete="off">
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="교정이 필요한 단어를 입력하세요 (예: 끄어읽기)"
+            class="w-full px-5 py-4 pr-28 text-base sm:text-lg rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-blue-500 dark:focus:border-blue-400 focus:ring-4 focus:ring-blue-500/10 outline-none transition"
+            aria-label="검색어 입력"
+          >
+          <button
+            type="submit"
+            class="absolute right-2 top-1/2 -translate-y-1/2 px-5 py-2 bg-blue-600 hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600 text-white font-medium rounded-xl transition"
+          >
+            교정하기
+          </button>
+        </form>
+        <p class="text-xs text-slate-500 dark:text-slate-500 mt-2 text-left">
+          💡 예: <button class="search-example underline decoration-dotted">되/돼</button> · <button class="search-example underline decoration-dotted">않/안</button> · <button class="search-example underline decoration-dotted">끄어읽기</button> · <button class="search-example underline decoration-dotted">어떡해</button> · <button class="search-example underline decoration-dotted">왠지</button>
+        </p>
+      </div>
+    </section>
+
+    <!-- 카테고리 바로가기 -->
+    <section class="mb-8">
+      <h2 class="text-sm font-medium text-slate-500 dark:text-slate-400 mb-3">카테고리</h2>
+      <div class="flex flex-wrap gap-2">
+        <a href="rules.html#띄어쓰기" class="px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition">띄어쓰기</a>
+        <a href="rules.html#맞춤법" class="px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition">맞춤법</a>
+        <a href="rules.html#외래어" class="px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition">외래어</a>
+        <a href="rules.html#표준어" class="px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition">표준어</a>
+        <a href="rules.html#한자어" class="px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition">한자어</a>
+      </div>
+    </section>
+
+    <!-- 결과 영역 -->
+    <section id="resultSection" class="hidden">
+      <div id="resultCard" class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 sm:p-8 shadow-sm">
+        <!-- JS가 동적으로 채움 -->
+      </div>
+
+      <!-- AdSense: 결과 아래 -->
+      <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXX" data-ad-slot="XXXXX"></ins> -->
+    </section>
+
+    <!-- 추천 검색어 (결과 없을 때) -->
+    <section id="suggestionsSection" class="hidden">
+      <div class="bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-2xl p-6">
+        <h3 class="font-medium text-amber-900 dark:text-amber-200 mb-2">😅 찾지 못했어요</h3>
+        <p class="text-sm text-amber-800 dark:text-amber-300 mb-4">다른 단어로 시도해 보거나, 아래 자주 찾는 표기를 확인해 보세요.</p>
+        <div class="flex flex-wrap gap-2">
+          <button class="search-example px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-amber-200 dark:border-amber-700 rounded-full hover:border-amber-500 transition">되/돼</button>
+          <button class="search-example px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-amber-200 dark:border-amber-700 rounded-full hover:border-amber-500 transition">않/안</button>
+          <button class="search-example px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-amber-200 dark:border-amber-700 rounded-full hover:border-amber-500 transition">끄어읽기</button>
+          <button class="search-example px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-amber-200 dark:border-amber-700 rounded-full hover:border-amber-500 transition">어떡해</button>
+          <button class="search-example px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-amber-200 dark:border-amber-700 rounded-full hover:border-amber-500 transition">왠지</button>
+          <button class="search-example px-3 py-1.5 text-sm bg-white dark:bg-slate-800 border border-amber-200 dark:border-amber-700 rounded-full hover:border-amber-500 transition">그냥</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 초기 상태: 데이터베이스 미리보기 -->
+    <section id="initialSection">
+      <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 sm:p-8 shadow-sm">
+        <h2 class="text-lg font-semibold mb-4">📚 현재 등록된 표기 <span id="entryCount" class="text-sm text-slate-500 dark:text-slate-400 font-normal"></span></h2>
+        <div id="entryList" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+          <!-- JS가 동적으로 채움 -->
+        </div>
+        <p class="text-xs text-slate-500 dark:text-slate-500 mt-4">
+          매주 신규 표기 추가 중 · 데이터 출처: <a href="https://www.korean.go.kr" target="_blank" rel="noopener" class="underline decoration-dotted">국립국어원 표준국어대사전</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- AdSense: 본문 하단 -->
+  <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXX" data-ad-slot="XXXXX"></ins> -->
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 mt-16">
+    <div class="max-w-3xl mx-auto px-4 py-8 text-sm text-slate-500 dark:text-slate-500">
+      <div class="flex flex-wrap gap-4 mb-4">
+        <a href="about.html" class="hover:text-blue-600 dark:hover:text-blue-400">소개</a>
+        <a href="how-to-use.html" class="hover:text-blue-600 dark:hover:text-blue-400">사용법</a>
+        <a href="rules.html" class="hover:text-blue-600 dark:hover:text-blue-400">규칙</a>
+        <a href="faq.html" class="hover:text-blue-600 dark:hover:text-blue-400">FAQ</a>
+        <a href="contact.html" class="hover:text-blue-600 dark:hover:text-blue-400">문의</a>
+        <a href="privacy.html" class="hover:text-blue-600 dark:hover:text-blue-400">개인정보</a>
+      </div>
+      <p>© 2026 fix-hangul · 데이터는 국립국어원 표준국어대사전(공공누리 제1유형)을 가공한 것입니다.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

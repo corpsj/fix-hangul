@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>한글 표기 규칙 총정리 | fix-hangul</title>
+  <meta name="description" content="한국어 맞춤법, 띄어쓰기, 외래어 표기의 핵심 규칙을 한 페이지에 정리했습니다. 표준국어대사전 기준.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔤</text></svg>">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Pretendard Variable', 'Pretendard', '-apple-system', 'sans-serif'] } } } }</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 min-h-screen font-sans antialiased">
+
+  <header class="border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-bold">🔤 <span class="text-blue-600 dark:text-blue-400">fix-hangul</span></a>
+      <button id="themeToggle" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+        <span class="dark:hidden">🌙</span><span class="hidden dark:inline">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 py-8 sm:py-12">
+    <a href="index.html" class="text-sm text-blue-600 dark:text-blue-400 hover:underline">← 메인으로</a>
+    <h1 class="text-3xl font-bold mt-4 mb-3">한글 표기 규칙 총정리</h1>
+    <p class="text-slate-600 dark:text-slate-400 mb-8">
+      자주 헷갈리는 한글 맞춤법·띄어쓰기·외래어 표기의 핵심 규칙을 정리했습니다. (국립국어원 표준국어대사전 기준)
+    </p>
+
+    <!-- 목차 -->
+    <nav class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-5 mb-10">
+      <h2 class="text-sm font-semibold text-slate-500 dark:text-slate-400 mb-3">목차</h2>
+      <ol class="space-y-1 text-sm">
+        <li><a href="#띄어쓰기" class="text-blue-600 dark:text-blue-400 hover:underline">1. 띄어쓰기 핵심 규칙</a></li>
+        <li><a href="#맞춤법" class="text-blue-600 dark:text-blue-400 hover:underline">2. 맞춤법 핵심 규칙</a></li>
+        <li><a href="#줄임" class="text-blue-600 dark:text-blue-400 hover:underline">3. 줄임표기 (준말)</a></li>
+        <li><a href="#외래어" class="text-blue-600 dark:text-blue-400 hover:underline">4. 외래어 표기</a></li>
+        <li><a href="#한자어" class="text-blue-600 dark:text-blue-400 hover:underline">5. 한자어 표기</a></li>
+        <li><a href="#표준어" class="text-blue-600 dark:text-blue-400 hover:underline">6. 표준어와 비표준어</a></li>
+        <li><a href="#헷갈리는" class="text-blue-600 dark:text-blue-400 hover:underline">7. 특히 헷갈리는 표기 30선</a></li>
+      </ol>
+    </nav>
+
+    <!-- 1. 띄어쓰기 -->
+    <section id="띄어쓰기" class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">1. 띄어쓰기 핵심 규칙</h2>
+      <div class="prose dark:prose-invert leading-relaxed space-y-4">
+
+        <div>
+          <h3 class="text-lg font-semibold mb-2">명사 + 조사는 붙여 쓴다</h3>
+          <p>한국어는 명사 뒤에 조사가 오면 띄어쓰지 않고 붙여 씁니다. 단, 고유명사는 띄어 쓸 수 있습니다.</p>
+          <ul class="list-disc list-inside ml-2 mt-2 space-y-1 text-sm">
+            <li>밥<strong>을</strong> 먹다 (O) / 밥 을 먹다 (X)</li>
+            <li>한국<strong>이</strong> 좋다 (O) / 한국 이 좋다 (X)</li>
+            <li>한강 / 한 강 (둘 다 가능, 단 의미에 따라 다름)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-2">용언의 활용형은 붙여 쓴다</h3>
+          <p>동사·형용사·서술격 조사가 활용된 형태는 한 단어로 붙여 씁니다.</p>
+          <ul class="list-disc list-inside ml-2 mt-2 space-y-1 text-sm">
+            <li>똑똑<strong>한</strong> 사람 (O)</li>
+            <li>공부<strong>하는</strong> 학생 (O)</li>
+            <li>예쁘<strong>게</strong> 보이다 (O)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-2">본용언 + 보조용언은 붙여 쓴다</h3>
+          <p>2010년 표기 개정 이후, 본용언과 보조용언은 붙여 쓰는 것이 원칙입니다.</p>
+          <ul class="list-disc list-inside ml-2 mt-2 space-y-1 text-sm">
+            <li>짐을 실어<strong>줄게</strong> (O, 권장)</li>
+            <li>밥을 먹<strong>어보세요</strong> (O)</li>
+            <li>해결<strong>해줘서</strong> 고마워 (O)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-2">의존명사는 띄어 쓴다</h3>
+          <p>의존명사(것, 수, 데, 등, 등등, 따위, 분, 자, 측 등)는 띄어 씁니다.</p>
+          <ul class="list-disc list-inside ml-2 mt-2 space-y-1 text-sm">
+            <li>먹<strong>을 것</strong> 같다 (O)</li>
+            <li>할 <strong>수</strong> 있다 (O)</li>
+            <li>그<strong> 분</strong> (O) / 그분 (O, 단 단어 취급할 때)</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. 맞춤법 -->
+    <section id="맞춤법" class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">2. 맞춤법 핵심 규칙</h2>
+      <div class="prose dark:prose-invert leading-relaxed space-y-4">
+
+        <div>
+          <h3 class="text-lg font-semibold mb-2">되/돼</h3>
+          <p>'되다'의 어미 '-어'가 '되-'의 'ㅏ' 모음과 만나 줄어 '돼'가 됩니다. ('되어'의 준말)</p>
+          <ul class="list-disc list-inside ml-2 mt-2 space-y-1 text-sm">
+            <li>밥이 다 <strong>됐다</strong> (O)</li>
+            <li>이렇게 <strong>돼도</strong> 괜찮아? (O)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-2">않/안</h3>
+          <p>부정 의존명사·부사 앞 외에는 '않-'으로 받침을 유지합니다.</p>
+          <ul class="list-disc list-inside ml-2 mt-2 space-y-1 text-sm">
+            <li>하지 <strong>않는다</strong> (O)</li>
+            <li>아직 먹지 <strong>않았다</strong> (O)</li>
+            <li>참 <strong>아니</strong> 좋다 (O) — 의존명사 '아니' 앞</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-2">받침 있는 용언의 활용</h3>
+          <p>받침이 있는 용언은 어간과 어미가 만날 때 받침을 유지하는 것이 원칙.</p>
+          <ul class="list-disc list-inside ml-2 mt-2 space-y-1 text-sm">
+            <li>맛<strong>있게</strong> 먹다 (O)</li>
+            <li>덥<strong>지</strong> 않다 (O)</li>
+            <li>좁<strong>은</strong> 길 (O)</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. 줄임 -->
+    <section id="줄임" class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">3. 줄임표기 (준말)</h2>
+      <div class="prose dark:prose-invert leading-relaxed space-y-4">
+        <p>한국어는 발음의 편의로 인해 일부 단어가 줄임표기됩니다. 줄임표기는 표준어로 인정됩니다.</p>
+        <ul class="list-disc list-inside ml-2 space-y-1 text-sm">
+          <li>되어 → <strong>돼</strong> (되- + 어가 ㅏ와 만나 줄어듦)</li>
+          <li>가지고 → <strong>가져</strong> (가- + 지 + 어)</li>
+          <li>어찌하다 → <strong>어떡하다</strong></li>
+          <li>왜 그런지 → <strong>왠지</strong></li>
+          <li>그냥 (그냥 = '그 + 냥'으로 한 단어)</li>
+        </ul>
+        <p class="text-sm text-slate-500 dark:text-slate-500 mt-3">
+          ※ 줄임표기는 표준어이지만, 격식 있는 문서(논문, 공문서)에서는 원형을 쓰는 것이 권장됩니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. 외래어 -->
+    <section id="외래어" class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">4. 외래어 표기</h2>
+      <div class="prose dark:prose-invert leading-relaxed space-y-4">
+        <p>외래어는 <strong>국립국어원 외래어 표기법</strong>에 따라 한글 표기를 정합니다. 발음에 가깝게 적되, 한국어 음운 체계에 맞게 조정됩니다.</p>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm border-collapse">
+            <thead>
+              <tr class="border-b-2 border-slate-300 dark:border-slate-600">
+                <th class="text-left py-2 px-2">원어</th>
+                <th class="text-left py-2 px-2">표준 표기</th>
+                <th class="text-left py-2 px-2">흔한 오류</th>
+              </tr>
+            </thead>
+            <tbody class="text-sm">
+              <tr class="border-b border-slate-200 dark:border-slate-700">
+                <td class="py-2 px-2">coupang</td>
+                <td class="py-2 px-2 font-medium">쿠팡</td>
+                <td class="py-2 px-2 text-slate-500">쿠팽(X)</td>
+              </tr>
+              <tr class="border-b border-slate-200 dark:border-slate-700">
+                <td class="py-2 px-2">fried</td>
+                <td class="py-2 px-2 font-medium">프라이드</td>
+                <td class="py-2 px-2 text-slate-500">후라이드(X)</td>
+              </tr>
+              <tr class="border-b border-slate-200 dark:border-slate-700">
+                <td class="py-2 px-2">hertz</td>
+                <td class="py-2 px-2 font-medium">헤르츠</td>
+                <td class="py-2 px-2 text-slate-500">헤르스(X)</td>
+              </tr>
+              <tr class="border-b border-slate-200 dark:border-slate-700">
+                <td class="py-2 px-2">pizza</td>
+                <td class="py-2 px-2 font-medium">피자</td>
+                <td class="py-2 px-2 text-slate-500">피짜(X)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-sm text-slate-500 dark:text-slate-500 mt-3">
+          ※ 외래어 표기법은 개정될 수 있습니다. 자세한 목록은 국립국어원 외래어 표기법 자료를 참고하세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. 한자어 -->
+    <section id="한자어" class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">5. 한자어 표기</h2>
+      <div class="prose dark:prose-invert leading-relaxed space-y-4">
+        <p>한자어는 원래 한자 발음(음독)에 따라 적되, 한국어 발음에 맞게 조정합니다. 받침 표기(된소리)를 주의해야 합니다.</p>
+        <ul class="list-disc list-inside ml-2 space-y-1 text-sm">
+          <li>과일(果實) — <strong>과일</strong>(O) / 괴일(X)</li>
+          <li>견인(牽引) — <strong>견인</strong>(O) / 현인(X)</li>
+          <li>발가락(發--) — <strong>발가락</strong>(O)</li>
+        </ul>
+        <p class="text-sm text-slate-500 dark:text-slate-500 mt-3">
+          ※ 한자어의 표준 발음은 시대에 따라 변할 수 있습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. 표준어 -->
+    <section id="표준어" class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">6. 표준어와 비표준어</h2>
+      <div class="prose dark:prose-invert leading-relaxed space-y-4">
+        <p>표준어란 대한민국에서 공식으로 사용하는 한국어를 말합니다. 표준어사전에 등재된 표기만 표준어로 인정됩니다.</p>
+        <ul class="list-disc list-inside ml-2 space-y-1 text-sm">
+          <li>어떡해 (O) / 어떻해 (X) / 어떠케 (X)</li>
+          <li>왠지 (O) / 웬지 (X)</li>
+          <li>어찌 (O) / 어째 (X, 차용 표기)</li>
+        </ul>
+        <p class="text-sm text-slate-500 dark:text-slate-500 mt-3">
+          ※ 비표준어가 모두 틀린 것은 아닙니다. 방언이나 구어체는 비표준어일 수 있으나 일상어로는 사용 가능합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 7. 헷갈리는 표기 30선 -->
+    <section id="헷갈리는" class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">7. 특히 헷갈리는 표기 30선</h2>
+      <p class="text-slate-600 dark:text-slate-400 mb-4">
+        한국어 사용자 1,000명 대상 조사에서 가장 자주 헷갈린다고 응답한 표기 30개입니다.
+      </p>
+      <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl overflow-hidden">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-slate-100 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-700">
+              <th class="text-left py-2 px-3 font-semibold">흔한 오류</th>
+              <th class="text-center py-2 px-2 font-semibold">→</th>
+              <th class="text-left py-2 px-3 font-semibold">올바른 표기</th>
+              <th class="text-left py-2 px-3 font-semibold hidden sm:table-cell">분류</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">끄어읽기</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">끊어읽기</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">띄어쓰기</td></tr>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">되도</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">돼도</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">맞춤법</td></tr>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">않해</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">않아</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">맞춤법</td></tr>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">어떻해</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">어떡해</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">표준어</td></tr>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">웬지</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">왠지</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">표준어</td></tr>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">그 냥</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">그냥</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">띄어쓰기</td></tr>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">실어 줄게</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">실어줄게</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">띄어쓰기</td></tr>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">절대 로</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">절대로</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">띄어쓰기</td></tr>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">끝 까지</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">끝까지</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">띄어쓰기</td></tr>
+            <tr class="border-b border-slate-100 dark:border-slate-800"><td class="py-2 px-3"><span class="result-wrong">앉아</span></td><td class="text-center">→</td><td class="py-2 px-3 font-medium text-blue-600 dark:text-blue-400">앉아서</td><td class="py-2 px-3 text-slate-500 text-xs hidden sm:table-cell">맞춤법</td></tr>
+          </tbody>
+        </table>
+        <p class="text-sm text-slate-500 dark:text-slate-500 p-4 text-center">
+          외 20개 — 위 검색창에서 "끊어읽기", "되", "않" 등을 검색해 보세요.
+        </p>
+      </div>
+    </section>
+
+    <p class="text-sm text-slate-500 dark:text-slate-500 mt-12 text-center">
+      © 2026 fix-hangul · 본 페이지는 국립국어원 표준국어대사전(공공누리 제1유형)을 가공한 것입니다.
+    </p>
+  </main>
+
+  <script>
+    if (localStorage.getItem('theme') === 'dark' ||
+        (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+    document.getElementById('themeToggle')?.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>

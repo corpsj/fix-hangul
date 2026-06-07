@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>사용 방법 | fix-hangul</title>
+  <meta name="description" content="fix-hangul 사용법. 1분이면 익힐 수 있는 한글 표기 교정 도구.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔤</text></svg>">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Pretendard Variable', 'Pretendard', '-apple-system', 'sans-serif'] } } } }</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 min-h-screen font-sans antialiased">
+
+  <header class="border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-bold">🔤 <span class="text-blue-600 dark:text-blue-400">fix-hangul</span></a>
+      <button id="themeToggle" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+        <span class="dark:hidden">🌙</span><span class="hidden dark:inline">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 py-8 sm:py-12">
+    <a href="index.html" class="text-sm text-blue-600 dark:text-blue-400 hover:underline">← 메인으로</a>
+    <h1 class="text-3xl font-bold mt-4 mb-6">사용 방법</h1>
+
+    <p class="leading-relaxed mb-8">
+      fix-hangul은 직관적인 1-페이지 도구입니다. 1분이면 모든 기능을 익힐 수 있어요.
+    </p>
+
+    <!-- Step 1 -->
+    <section class="mb-10">
+      <div class="flex items-start gap-4">
+        <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 font-bold flex items-center justify-center">1</div>
+        <div class="flex-1">
+          <h2 class="text-xl font-semibold mb-2">검색창에 단어 입력</h2>
+          <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-3">
+            메인 페이지의 검색창에 교정이 필요한 단어를 입력하세요. 띄어쓰기 오류가 있는 상태 그대로 입력해도 됩니다.
+          </p>
+          <div class="bg-slate-100 dark:bg-slate-800 rounded-lg p-4 font-mono text-sm">
+            <div class="text-slate-500 dark:text-slate-500 text-xs mb-1">예시 입력:</div>
+            <code>끄어읽기</code>, <code>되</code>, <code>않</code>, <code>어떡해</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 2 -->
+    <section class="mb-10">
+      <div class="flex items-start gap-4">
+        <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 font-bold flex items-center justify-center">2</div>
+        <div class="flex-1">
+          <h2 class="text-xl font-semibold mb-2">교정 결과 확인</h2>
+          <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-3">
+            Enter 키를 누르거나 "교정하기" 버튼을 클릭하면 결과가 표시됩니다. 결과에는 다음 정보가 포함됩니다.
+          </p>
+          <ul class="space-y-2 text-sm">
+            <li class="flex gap-2"><span class="font-semibold text-blue-600 dark:text-blue-400">✅ 올바른 표기</span> <span class="text-slate-600 dark:text-slate-400">— 표준 표기</span></li>
+            <li class="flex gap-2"><span class="font-semibold text-blue-600 dark:text-blue-400">📖 교정 근거</span> <span class="text-slate-600 dark:text-slate-400">— 왜 이 표기가 표준인지</span></li>
+            <li class="flex gap-2"><span class="font-semibold text-blue-600 dark:text-blue-400">💡 예문</span> <span class="text-slate-600 dark:text-slate-400">— 실제 사용 예시</span></li>
+            <li class="flex gap-2"><span class="font-semibold text-blue-600 dark:text-blue-400">⚠️ 흔한 오류</span> <span class="text-slate-600 dark:text-slate-400">— 자주 틀리는 패턴</span></li>
+            <li class="flex gap-2"><span class="font-semibold text-blue-600 dark:text-blue-400">🔗 관련 표기</span> <span class="text-slate-600 dark:text-slate-400">— 함께 보면 좋은 항목</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 3 -->
+    <section class="mb-10">
+      <div class="flex items-start gap-4">
+        <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 font-bold flex items-center justify-center">3</div>
+        <div class="flex-1">
+          <h2 class="text-xl font-semibold mb-2">관련 표기로 더 학습</h2>
+          <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+            "🔗 관련 표기"에 표시된 항목을 클릭하면 곧바로 다른 표기도 확인할 수 있습니다. 띄어쓰기·맞춤법·외래어 표기는 서로 연관되어 있어 한 번에 여러 항목을 함께 익히면 효과적입니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 팁 -->
+    <section class="mb-10 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-2xl p-6">
+      <h2 class="text-lg font-semibold mb-3">💡 알아두면 좋은 팁</h2>
+      <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+        <li><strong>부분 일치도 검색됩니다</strong>: "끊어" 만 입력해도 "끊어읽기" 항목이 매칭됩니다.</li>
+        <li><strong>오타도 교정됩니다</strong>: "끄어" 처럼 1-2글자 틀려도 fuzzy 매칭으로 찾아냅니다.</li>
+        <li><strong>키보드 단축키</strong>: 검색창에 포커스 후 Enter 한 번이면 결과 표시.</li>
+        <li><strong>다크모드</strong>: 우상단 🌙/☀️ 버튼 또는 시스템 테마 자동 추적.</li>
+        <li><strong>모바일 최적화</strong>: 375px 화면에서도 모든 기능 사용 가능.</li>
+      </ul>
+    </section>
+
+    <!-- 한계 -->
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold mb-3">⚠️ 한계점</h2>
+      <div class="bg-slate-100 dark:bg-slate-800 rounded-lg p-5 space-y-2 text-sm">
+        <p>• <strong>긴 글 전체 교정은 불가능</strong>: 본 도구는 <strong>단어 단위</strong> 표기 교정용입니다. 문단·문서 단위 교정이 필요하면 <a href="https://www.korean.go.kr" target="_blank" rel="noopener" class="text-blue-600 dark:text-blue-400 underline">국립국어원 맞춤법 검사기</a>를 함께 사용해 주세요.</p>
+        <p>• <strong>200자 이내 검색</strong>: 너무 긴 입력은 매칭이 부정확해질 수 있습니다.</p>
+        <p>• <strong>분쟁 영역은 표기법 시간 차이 가능</strong>: 일부 표기는 1988년·2010년 표기 개정에 따라 기준이 달라진 경우가 있습니다. 본 도구는 최신 표준국어대사전 기준을 따릅니다.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    if (localStorage.getItem('theme') === 'dark' ||
+        (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+    document.getElementById('themeToggle')?.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>

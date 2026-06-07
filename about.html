@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>사이트 소개 | fix-hangul</title>
+  <meta name="description" content="fix-hangul은 한국어 맞춤법, 띄어쓰기, 외래어 표기 교정을 무료로 제공하는 1인 프로젝트입니다.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔤</text></svg>">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Pretendard Variable', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif'] } } } }</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 min-h-screen font-sans antialiased">
+
+  <header class="border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-bold">🔤 <span class="text-blue-600 dark:text-blue-400">fix-hangul</span></a>
+      <button id="themeToggle" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+        <span class="dark:hidden">🌙</span><span class="hidden dark:inline">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 py-8 sm:py-12 prose dark:prose-invert">
+    <a href="index.html" class="text-sm text-blue-600 dark:text-blue-400 hover:underline">← 메인으로</a>
+    <h1 class="text-3xl font-bold mt-4 mb-6">사이트 소개</h1>
+
+    <h2 class="text-xl font-semibold mt-8 mb-3">무엇인가요?</h2>
+    <p class="leading-relaxed mb-4">
+      <strong>fix-hangul</strong>은 한국어 맞춤법, 띄어쓰기, 외래어 표기 교정을 1초 만에 확인할 수 있는 무료 도구입니다.
+      "되/돼", "않/안", "끄어읽기/끊어읽기"처럼 자주 헷갈리는 표기를 검색창에 입력하면 표준국어대사전 기준 올바른 표기와 그 근거를 즉시 알려드립니다.
+    </p>
+
+    <h2 class="text-xl font-semibold mt-8 mb-3">왜 만들었나요?</h2>
+    <p class="leading-relaxed mb-4">
+      한국어 사용자는 5,000만 명 이상이지만, 일상에서 자주 헷갈리는 표기를 확인하려면 국립국어원 사이트에 직접 들어가 검색해야 하는 번거로움이 있습니다. 모바일에서는 더더욱 사용성이 떨어지고, 외래어 표기는 검색조차 잘 안 됩니다.
+    </p>
+    <p class="leading-relaxed mb-4">
+      fix-hangul은 <strong>"검색 한 번으로 1초 해결"</strong>이라는 단순한 목표로 만들어졌습니다. 1인 개발자가 ChatGPT의 도움으로 2주 만에 제작했고, 서버 비용은 0원, 데이터는 국립국어원 표준국어대사전의 공공누리 1유형 자료를 가공한 것입니다.
+    </p>
+
+    <h2 class="text-xl font-semibold mt-8 mb-3">주요 특징</h2>
+    <ul class="list-disc list-inside space-y-2 mb-4 leading-relaxed">
+      <li><strong>무료</strong>: 회원가입, 결제, 광고 팝업 일체 없음. 검색만 하면 됩니다.</li>
+      <li><strong>오프라인 가능</strong>: 정적 사이트라 데이터가 한 번 로드되면 인터넷 없이도 동작합니다.</li>
+      <li><strong>다크모드</strong>: 시스템 테마 자동 추적 + 수동 토글 (localStorage 저장).</li>
+      <li><strong>모바일 최적화</strong>: 375px 화면에서도 깨짐 없이 사용 가능.</li>
+      <li><strong>신뢰할 수 있는 출처</strong>: 모든 데이터는 국립국어원 표준국어대사전 기반.</li>
+    </ul>
+
+    <h2 class="text-xl font-semibold mt-8 mb-3">데이터 출처 및 라이선스</h2>
+    <p class="leading-relaxed mb-4">
+      본 사이트의 표기 데이터는 <a href="https://www.korean.go.kr" target="_blank" rel="noopener" class="text-blue-600 dark:text-blue-400 underline">국립국어원 표준국어대사전</a>의 자료를 가공한 것으로, <a href="https://www.kogl.or.kr" target="_blank" rel="noopener" class="text-blue-600 dark:text-blue-400 underline">공공누리 제1유형</a> (출처 표시, 상업적 이용 가능)에 따라 사용되었습니다.
+    </p>
+
+    <h2 class="text-xl font-semibold mt-8 mb-3">연락처</h2>
+    <p class="leading-relaxed mb-4">
+      표기 추가·수정 요청, 오류 신고, 협업 제안은 <a href="contact.html" class="text-blue-600 dark:text-blue-400 underline">문의 페이지</a>를 통해 주시면 검토 후 반영하겠습니다.
+    </p>
+
+    <h2 class="text-xl font-semibold mt-8 mb-3">기술 스택</h2>
+    <ul class="list-disc list-inside space-y-1 mb-4 leading-relaxed text-sm">
+      <li>HTML5 + Tailwind CSS (CDN)</li>
+      <li>Pretendard Variable Font (CDN)</li>
+      <li>Vanilla JavaScript (ES6+)</li>
+      <li>정적 데이터 (data/entries.json)</li>
+      <li>Cloudflare Pages (무료 호스팅)</li>
+    </ul>
+
+    <p class="text-sm text-slate-500 dark:text-slate-500 mt-12">
+      © 2026 fix-hangul · 마지막 업데이트: 2026-06-07
+    </p>
+  </main>
+
+  <script>
+    // 다크모드
+    if (localStorage.getItem('theme') === 'dark' ||
+        (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+    document.getElementById('themeToggle')?.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>
